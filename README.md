@@ -22,22 +22,22 @@ please send us a pull request.
 | [ASPLOS'27](<https://www.asplos-conference.org/asplos2027/cfp/>) | ACM | [A*](<https://www.asplos-conference.org/asplos2027/cfp/>) | SE | | 11 | 2C | closed | GR |
 | [FSE'27](<https://conf.researchr.org/track/fse-2027/fse-2027-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/52>) | SE | | 18 | 1C | closed | CN |
 | [ICSE'28](<https://conf.researchr.org/track/icse-2028/icse-2028-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/1209>) | SE | | 10 | 2C | 2027-07-01 | US |
-| [ICSE-NIER'28](<https://conf.researchr.org/home/icse-2028>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/1209>) | SE | 4 | | 2C | closed | US |
+| [ICSE-NIER'28](<https://conf.researchr.org/home/icse-2028>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/1209>) | SE | 4 | | 2C | | US |
 | [ICSE-SRC'27](<https://conf.researchr.org/track/icse-2027/icse-2027-src>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/1209>) | SE | 2 | | 2C | closed | IE |
 | [PLDI'27](<https://pldi27.sigplan.org/track/pldi-2027-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/84>) | PL | | 20 | 1C | closed | US |
 | [POPL'27](<https://popl27.sigplan.org/track/POPL-2027-popl-research-papers>) | ACM | [A*](<https://popl27.sigplan.org/track/POPL-2027-popl-research-papers>) | SE | | 25 | 1C | closed | MX |
 | [CGO'27](<https://2027.cgo.org/track/cgo-2027-papers>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1362>) | PL | | 11 | 2C | closed | US |
-| [EASE'27](<https://conf.researchr.org/home/ease-2027>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1022>) | SE | 6 | 10 | 2C | 2027-01-22 | VN |
+| [EASE'27](<https://conf.researchr.org/track/ease-2027/ease-2027-papers>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1022>) | SE | 6 | 10 | 2C | 2027-01-22 | VN |
 | [ECOOP'27](<https://2027.ecoop.org/track/ecoop-2027-technical-papers>) | Dagstuhl | [A](<https://portal.core.edu.au/conf-ranks/488>) | SE | | | 1C | 2027-02-11 | IT |
 | [ECSA'27](<https://conf.researchr.org/track/ecsa-2027/ecsa-2027-research-track>) | Springer | [A](<https://portal.core.edu.au/conf-ranks/2165>) | SA | 8 | 16 | LNCS | 2027-03-19 | PT |
-| [ESOP'28](<https://etaps.org/2028/>) | Springer | [A](<https://portal.core.edu.au/conf-ranks/514>) | PL | 15 | 25 | LNCS | closed | DE |
-| [ICFP'27](<https://icfp27.sigplan.org>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1037>) | PL | 12 | 25 | 1C | 2027-02-25 | NL |
+| [ESOP'28](<https://etaps.org/2028/>) | Springer | [A](<https://portal.core.edu.au/conf-ranks/514>) | PL | 15 | 25 | LNCS | | DE |
+| [ICFP'27](<https://icfp27.sigplan.org/track/icfp-2027-icfp-papers>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1037>) | PL | 12 | 25 | 1C | 2027-02-25 | NL |
 | [ICPC'27](<https://conf.researchr.org/track/icpc-2027/icpc-2027-research-track>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1181>) | SE | | 10 | 2C | closed | IE |
 | [ICSA'27](<https://conf.researchr.org/track/icsa-2027/icsa-2027-papers>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/791>) | SE, SA | | 10 | 2C | closed | AU |
-| [ICSME'27](<https://conf.researchr.org/home/icsme-2027>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/676>) | SE | | 10 | 2C | 2027-02-26 | CA |
+| [ICSME'27](<https://conf.researchr.org/track/icsme-2027/icsme-2027-papers>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/676>) | SE | | 10 | 2C | 2027-02-26 | CA |
 | [ICST'27](<https://conf.researchr.org/track/icst-2027/icst-2027-research-papers>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/1221>) | ST | | 10 | 2C | closed | ES |
 | [ISSRE'27](<https://conf.researchr.org/track/issre-2027/issre-2027-papers>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/1411>) | SE | 10 | 12 | 2C | 2027-04-16 | MO |
-| [ISSTA'27](<https://conf.researchr.org/home/issta-2027>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1412>) | ST | | 18 | 1C | 2027-01-11 | SG |
+| [ISSTA'27](<https://conf.researchr.org/track/issta-2027/issta-2027-research-papers>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1412>) | ST | | 18 | 1C | 2027-01-11 | SG |
 | [MSR'27](<https://2027.msrconf.org/track/msr-2027-technical-papers>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/711>) | SE | 4 | 10 | 2C | closed | IE |
 | [SANER'27](<https://conf.researchr.org/track/saner-2027/saner-2027-papers>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/2280>) | SE | | 10 | 2C | closed | US |
 | [SEAMS'27](<https://conf.researchr.org/track/seams-2027/seams-2027-research-track>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/2281>) | SE | 6 | 10 | 2C | closed | IE |
