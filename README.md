@@ -41,7 +41,7 @@ please send us a pull request.
 | [SEAMS'27](<https://conf.researchr.org/track/seams-2027/seams-2027-research-track>) | IEEE | [A](<https://portal.core.edu.au/conf-ranks/2281>) | SE | 6 | 10 | 2C | closed | IE |
 | [SPLASH'27](<https://2027.splashcon.org/track/splashoopsla2027>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/18>) | PL | | 23 | 1C | 2027-04-07 | CZ |
 | [APLAS'26](<https://conf.researchr.org/track/aplas-atva-2026/aplas-2026>) | Springer | [B](<https://conf.researchr.org/home/aplas-atva-2026>) | PL | | 17 | LNCS | closed | HK |
-| [CC'27](<https://conf.researchr.org/track/CC-2027/CC-2027-research-papers>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/936>) | PL | | 10 | 2C | 2026-12-03 | US |
+| [CC'27](<https://conf.researchr.org/track/CC-2027/CC-2027-research-papers>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/936>) | PL | | 10 | 2C | closed | US |
 | [PPoPP'27](<https://ppopp27.sigplan.org/track/PPoPP-2027-papers>) | ACM | [B](<https://conf.researchr.org/home/ppopp-2027>) | PL | | 10 | 2C | closed | US |
 | [REFSQ'27](<https://2027.refsq.org/track/refsq-2027-research-papers>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/1521>) | SE | 8 | 15 | LNCS | closed | CH |
 | [SEAA'27](<https://dsd-seaa.com/seaa2027/>) | | [B](<https://portal.core.edu.au/conf-ranks/464>) | SE, PL | | | | | AT |
