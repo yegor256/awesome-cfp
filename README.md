@@ -51,7 +51,7 @@ please send us a pull request.
 | [ICFEM'26](<https://icfem2026.github.io/>) | Springer | [C](<https://icfem2026.github.io/>) | SE | | 16 | LNCS | closed | UK |
 | [PPDP'26](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | Springer | [C](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | PL | 8 | 15 | LNCS | closed | US |
 | [QRS'27](<https://qrs27.techconf.org/track/regular>) | | [C](<https://portal.core.edu.au/conf-ranks/1185>) | SE | 10 | 12 | 2C | 2027-04-20 | FR |
-| [SCAM'27](<https://www.ieee-scam.org/>) | IEEE | [C](<https://www.ieee-scam.org/>) | SE | | 12 | 2C | | CA |
+| [SCAM'27](<https://conf.researchr.org/series/scam>) | IEEE | [C](<https://conf.researchr.org/series/scam>) | SE | | 12 | 2C | | CA |
 
 **SE** stands for "Software Engineering",
 **SA** for "Software Architecture",
