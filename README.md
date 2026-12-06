@@ -42,16 +42,16 @@ please send us a pull request.
 | [SPLASH'27](<https://2027.splashcon.org/track/splashoopsla2027>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/18>) | PL | | 23 | 1C | 2027-04-07 | CZ |
 | [APLAS'26](<https://conf.researchr.org/track/aplas-atva-2026/aplas-2026>) | Springer | [B](<https://conf.researchr.org/home/aplas-atva-2026>) | PL | | 17 | LNCS | closed | HK |
 | [CC'27](<https://conf.researchr.org/track/CC-2027/CC-2027-research-papers>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/936>) | PL | | 10 | 2C | closed | US |
-| [PPoPP'27](<https://ppopp27.sigplan.org/track/PPoPP-2027-papers>) | ACM | [B](<https://conf.researchr.org/home/ppopp-2027>) | PL | | 10 | 2C | closed | US |
+| [PPoPP'27](<https://ppopp27.sigplan.org/track/PPoPP-2027-papers>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/1691>) | PL | | 10 | 2C | closed | US |
 | [REFSQ'27](<https://2027.refsq.org/track/refsq-2027-research-papers>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/1521>) | SE | 8 | 15 | LNCS | closed | CH |
 | [SEAA'27](<https://dsd-seaa.com/seaa2027/>) | | [B](<https://portal.core.edu.au/conf-ranks/464>) | SE, PL | | | | | AT |
 | [SLE'26](<https://www.sleconf.org/2026/CFP.html>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/1215>) | SE, PL | | 12 | 2C | closed | FR |
 | [SSBSE'27](<https://conf.researchr.org/home/ssbse-2027>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/2283>) | SE | | | | | CN |
-| [CLEI'27](<https://clei.org/>) | IEEE | [C](<https://clei.org/>) | SE | 4 | 10 | | | PY |
-| [ICFEM'26](<https://icfem2026.github.io/>) | Springer | [C](<https://icfem2026.github.io/>) | SE | | 16 | LNCS | closed | UK |
-| [PPDP'26](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | Springer | [C](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | PL | 8 | 15 | LNCS | closed | US |
+| [CLEI'27](<https://clei.org/>) | IEEE | [C](<https://portal.core.edu.au/conf-ranks/1589>) | SE | 4 | 10 | | | PY |
+| [ICFEM'26](<https://icfem2026.github.io/>) | Springer | [C](<https://portal.core.edu.au/conf-ranks/1031>) | SE | | 16 | LNCS | closed | UK |
+| [PPDP'26](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | Springer | [C](<https://portal.core.edu.au/conf-ranks/1176>) | PL | 8 | 15 | LNCS | closed | US |
 | [QRS'27](<https://qrs27.techconf.org/track/regular>) | | [C](<https://portal.core.edu.au/conf-ranks/1185>) | SE | 10 | 12 | 2C | 2027-04-20 | FR |
-| [SCAM'27](<https://conf.researchr.org/series/scam>) | IEEE | [C](<https://conf.researchr.org/series/scam>) | SE | | 12 | 2C | | CA |
+| [SCAM'27](<https://conf.researchr.org/series/scam>) | IEEE | [C](<https://portal.core.edu.au/conf-ranks/718>) | SE | | 12 | 2C | | CA |
 
 **SE** stands for "Software Engineering",
 **SA** for "Software Architecture",
