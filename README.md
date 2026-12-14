@@ -67,9 +67,41 @@ they _usually_ expect 4-pages papers.
 
 **Format** should be either LNCS, 2C (two columns), or 1C (one column).
 
+## Closed research calls
+
+Last checked against official CFPs and conference series websites on
+2026-12-14. For the closed entries below, no later main-track submission
+round or next-edition research CFP with a future deadline was found.
+They remain `closed` in the curated list; conference attendance, invited
+revisions, and camera-ready deadlines do not reopen a research call.
+These are the verified dates for the editions whose calls have closed,
+not new submission opportunities. Conference dates include co-located events
+where the official site gives a combined date range.
+
+| Edition and official CFP | Conference dates | Last paper deadline (closed) |
+| --- | --- | --- |
+| [ASPLOS'27](<https://www.asplos-conference.org/asplos2027/cfp/>) | 2027-04-11 to 2027-04-15 | 2026-09-09 |
+| [FSE'27](<https://conf.researchr.org/track/fse-2027/fse-2027-papers>) | 2027-07-12 to 2027-07-16 | 2026-10-03 |
+| [PLDI'27](<https://pldi27.sigplan.org/track/pldi-2027-papers>) | 2027-06-05 to 2027-06-11 | 2026-11-12 |
+| [POPL'27](<https://popl27.sigplan.org/track/POPL-2027-popl-research-papers>) | 2027-01-10 to 2027-01-16 | 2026-07-09 |
+| [CGO'27](<https://2027.cgo.org/track/cgo-2027-papers>) | 2027-03-20 to 2027-03-24 | 2026-09-10 |
+| [ICPC'27](<https://conf.researchr.org/track/icpc-2027/icpc-2027-research-track>) | 2027-04-25 to 2027-04-26 | 2026-11-05 |
+| [ICSA'27](<https://conf.researchr.org/track/icsa-2027/icsa-2027-papers>) | Not announced | 2026-11-04 |
+| [ICST'27](<https://conf.researchr.org/track/icst-2027/icst-2027-research-papers>) | 2027-05-17 to 2027-05-21 | 2026-11-02 |
+| [MSR'27](<https://2027.msrconf.org/track/msr-2027-technical-papers>) | 2027-04-26 to 2027-04-27 | 2026-10-23 |
+| [SANER'27](<https://conf.researchr.org/track/saner-2027/saner-2027-papers>) | 2027-03-09 to 2027-03-12 | 2026-09-25 |
+| [SEAMS'27](<https://conf.researchr.org/track/seams-2027/seams-2027-research-track>) | 2027-04-26 to 2027-04-27 | 2026-10-23 |
+| [APLAS'26](<https://conf.researchr.org/track/aplas-atva-2026/aplas-2026>) | 2026-12-01 to 2026-12-04 | 2026-06-22 |
+| [CC'27](<https://conf.researchr.org/track/CC-2027/CC-2027-research-papers>) | 2027-03-20 to 2027-03-21 | 2026-12-03 |
+| [PPoPP'27](<https://ppopp27.sigplan.org/track/PPoPP-2027-papers>) | 2027-03-20 to 2027-03-24 | 2026-08-03 |
+| [REFSQ'27](<https://2027.refsq.org/track/refsq-2027-research-papers>) | 2027-04-12 to 2027-04-15 | 2026-11-12 |
+| [SLE'26](<https://www.sleconf.org/2026/CFP.html>) | [2026-07-02 to 2026-07-03](<https://conf.researchr.org/home/sle-2026>) | 2026-03-06 |
+| [ICFEM'26](<https://icfem2026.github.io/>) | 2026-11-17 to 2026-11-20 | 2026-06-22 |
+| [PPDP'26](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | 2026-08-27 to 2026-08-29 | 2026-05-31 |
+
 ## How to Contribute
 
-The table above is the only source of data in this repository,
+The tables above are the only source of data in this repository,
 there is no generator behind it: just edit `README.md` and submit a pull request.
 Please, follow these rules:
 
