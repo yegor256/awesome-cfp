@@ -51,7 +51,7 @@ please send us a pull request.
 | [ICFEM'26](<https://icfem2026.github.io/>) | Springer | [C](<https://portal.core.edu.au/conf-ranks/1031>) | SE | | 16 | LNCS | closed | UK |
 | [PPDP'26](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | Springer | [C](<https://portal.core.edu.au/conf-ranks/1176>) | PL | 8 | 15 | LNCS | closed | US |
 | [QRS'27](<https://qrs27.techconf.org/track/regular>) | | [C](<https://portal.core.edu.au/conf-ranks/1185>) | SE | 10 | 12 | 2C | 2027-04-20 | FR |
-| [SCAM'27](<https://conf.researchr.org/series/scam>) | IEEE | [C](<https://portal.core.edu.au/conf-ranks/718>) | SE | | 12 | 2C | | CA |
+| [SCAM'27](<https://www.ieee-scam.org/>) | IEEE | [C](<https://portal.core.edu.au/conf-ranks/718>) | SE | | 12 | 2C | | CA |
 
 **SE** stands for "Software Engineering",
 **SA** for "Software Architecture",
@@ -70,7 +70,7 @@ they _usually_ expect 4-pages papers.
 ## Closed research calls
 
 Last checked against official CFPs and conference series websites on
-2026-12-27. For the closed entries below, no later main-track submission
+2026-12-30. For the closed entries below, no later main-track submission
 round or next-edition research CFP with a future deadline was found.
 They remain `closed` in the curated list; conference attendance, invited
 revisions, and camera-ready deadlines do not reopen a research call.
@@ -86,7 +86,7 @@ where the official site gives a combined date range.
 | [POPL'27](<https://popl27.sigplan.org/track/POPL-2027-popl-research-papers>) | 2027-01-10 to 2027-01-16 | 2026-07-09 |
 | [CGO'27](<https://2027.cgo.org/track/cgo-2027-papers>) | 2027-03-20 to 2027-03-24 | 2026-09-10 |
 | [ICPC'27](<https://conf.researchr.org/track/icpc-2027/icpc-2027-research-track>) | 2027-04-25 to 2027-04-26 | 2026-11-05 |
-| [ICSA'27](<https://conf.researchr.org/track/icsa-2027/icsa-2027-papers>) | Not announced | 2026-11-04 |
+| [ICSA'27](<https://conf.researchr.org/track/icsa-2027/icsa-2027-papers>) | [2027-03-08 to 2027-03-12](<https://conf.researchr.org/attending/icsa-2027/registration>) | 2026-11-04 |
 | [ICST'27](<https://conf.researchr.org/track/icst-2027/icst-2027-research-papers>) | 2027-05-17 to 2027-05-21 | 2026-11-02 |
 | [MSR'27](<https://2027.msrconf.org/track/msr-2027-technical-papers>) | 2027-04-26 to 2027-04-27 | 2026-10-23 |
 | [SANER'27](<https://conf.researchr.org/track/saner-2027/saner-2027-papers>) | 2027-03-09 to 2027-03-12 | 2026-09-25 |
@@ -98,6 +98,17 @@ where the official site gives a combined date range.
 | [SLE'26](<https://www.sleconf.org/2026/CFP.html>) | [2026-07-02 to 2026-07-03](<https://conf.researchr.org/home/sle-2026>) | 2026-03-06 |
 | [ICFEM'26](<https://icfem2026.github.io/>) | 2026-11-17 to 2026-11-20 | 2026-06-22 |
 | [PPDP'26](<https://icfp26.sigplan.org/home/lopstr-ppdp-2026>) | 2026-08-27 to 2026-08-29 | 2026-05-31 |
+
+## Research calls awaiting deadlines
+
+As of 2026-12-30, the organizers had yet to publish main-track submission
+deadlines for these editions.
+
+| Edition and official site | Conference dates |
+| --- | --- |
+| [ESOP'28](<https://etaps.org/2028/>) | 2028-04-02 to 2028-04-07 (ETAPS) |
+| [SSBSE'27](<https://conf.researchr.org/home/ssbse-2027>) | Not announced |
+| [SCAM'27](<https://www.ieee-scam.org/>) | 2027-09-07 to 2027-09-08 |
 
 ## How to Contribute
 
