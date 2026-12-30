@@ -44,7 +44,7 @@ please send us a pull request.
 | [CC'27](<https://conf.researchr.org/track/CC-2027/CC-2027-research-papers>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/936>) | PL | | 10 | 2C | closed | US |
 | [PPoPP'27](<https://ppopp27.sigplan.org/track/PPoPP-2027-papers>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/1691>) | PL | | 10 | 2C | closed | US |
 | [REFSQ'27](<https://2027.refsq.org/track/refsq-2027-research-papers>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/1521>) | SE | 8 | 15 | LNCS | closed | CH |
-| [SEAA'27](<https://dsd-seaa.com/seaa2027/>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/464>) | SE, PL | | | LNCS | 2027-04-11 | AT |
+| [SEAA'27](<https://dsd-seaa.com/seaa2027/>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/464>) | SE, PL | 8 | 16 | LNCS | 2027-04-11 | AT |
 | [SLE'26](<https://www.sleconf.org/2026/CFP.html>) | ACM | [B](<https://portal.core.edu.au/conf-ranks/1215>) | SE, PL | | 12 | 2C | closed | FR |
 | [SSBSE'27](<https://conf.researchr.org/home/ssbse-2027>) | Springer | [B](<https://portal.core.edu.au/conf-ranks/2283>) | SE | | | | | CN |
 | [CLEI'27](<https://conferencia2027.clei.org/llamado/>) | IEEE | [C](<https://portal.core.edu.au/conf-ranks/1589>) | SE | 4 | 10 | 2C | 2027-04-16 | PY |
@@ -70,7 +70,7 @@ they _usually_ expect 4-pages papers.
 ## Closed research calls
 
 Last checked against official CFPs and conference series websites on
-2026-12-14. For the closed entries below, no later main-track submission
+2026-12-27. For the closed entries below, no later main-track submission
 round or next-edition research CFP with a future deadline was found.
 They remain `closed` in the curated list; conference attendance, invited
 revisions, and camera-ready deadlines do not reopen a research call.
