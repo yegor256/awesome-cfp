@@ -21,7 +21,7 @@ please send us a pull request.
 | [ASE'27](<https://conf.researchr.org/track/ase-2027/ase-2027-research-track>) | IEEE | [A*](<https://portal.core.edu.au/conf-ranks/279>) | SE | | 10 | 2C | 2027-03-10 | US |
 | [ASPLOS'27](<https://www.asplos-conference.org/asplos2027/cfp/>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/147>) | SE | | 11 | 2C | closed | GR |
 | [FSE'27](<https://conf.researchr.org/track/fse-2027/fse-2027-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/52>) | SE | | 18 | 1C | closed | CN |
-| [ICSE'28](<https://conf.researchr.org/track/icse-2028/icse-2028-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/1209>) | SE | | 10 | 2C | 2027-07-01 | US |
+| [ICSE'28](<https://conf.researchr.org/track/icse-2028/icse-2028-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/1209>) | SE | | 10 | 2C | 2027-06-30 | US |
 | [PLDI'27](<https://pldi27.sigplan.org/track/pldi-2027-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/84>) | PL | | 20 | 1C | closed | US |
 | [POPL'27](<https://popl27.sigplan.org/track/POPL-2027-popl-research-papers>) | ACM | [A*](<https://portal.core.edu.au/conf-ranks/82>) | PL | | 25 | 1C | closed | MX |
 | [CGO'27](<https://2027.cgo.org/track/cgo-2027-papers>) | ACM | [A](<https://portal.core.edu.au/conf-ranks/1362>) | PL | | 11 | 2C | closed | US |
